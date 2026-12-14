@@ -1,9 +1,9 @@
 {
-  "versionCode": 15,
-  "versionName": "0.5.8",
-  "apkUrl": "https://github.com/lonealan/xiaobai-island-updates/releases/download/v0.5.8/xiaobai-island-v0.5.8.apk",
-  "sha256": "9fa68e7ce792456e83fddbb3e966c438a2a1967445f533b9e4dfd8cdc4450b4c",
-  "size": 70690,
-  "notes": "重启作用域按钮（免重启手机）+ 热更新通道开通",
-  "sig": "wQjbd8cSMZ9z4vViAh/Q8va0Xw4t6D3T2D7JGTq4FuGZhFyQIlpiTpHEYZAEOzPaT00Rv2nZyqXZYmJTqUj7Cg=="
+  "versionCode": 16,
+  "versionName": "0.6.0",
+  "apkUrl": "https://github.com/lonealan/xiaobai-island-updates/releases/download/v0.6.0/xiaobai-island-v0.6.0.apk",
+  "sha256": "0be108d048ad961ff81dc1c03eb67b5d890d09a9ff58e1915f2754328298fe61",
+  "size": 66594,
+  "notes": "核心重写：自绘灵动岛，展开盖状态栏，回收小胶囊",
+  "sig": "95iByNR1sUEOODsUxzwPO/yVT7YHy7UCopnixCaagLWhKn1OXNobClEN1lJ0RwyyRMBMXWQaLWcSxaRONn6dBw=="
 }
