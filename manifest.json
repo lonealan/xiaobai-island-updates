@@ -1,9 +1,9 @@
 {
-  "versionCode": 16,
-  "versionName": "0.6.0",
-  "apkUrl": "https://github.com/lonealan/xiaobai-island-updates/releases/download/v0.6.0/xiaobai-island-v0.6.0.apk",
-  "sha256": "0be108d048ad961ff81dc1c03eb67b5d890d09a9ff58e1915f2754328298fe61",
+  "versionCode": 17,
+  "versionName": "0.6.1",
+  "apkUrl": "https://github.com/lonealan/xiaobai-island-updates/releases/download/v0.6.1/xiaobai-island-v0.6.1.apk",
+  "sha256": "ccbbddd6086644f6012bbf2c30db2a860322485c66d18aede84e4c5209e0c6dd",
   "size": 66594,
-  "notes": "核心重写：自绘灵动岛，展开盖状态栏，回收小胶囊",
-  "sig": "95iByNR1sUEOODsUxzwPO/yVT7YHy7UCopnixCaagLWhKn1OXNobClEN1lJ0RwyyRMBMXWQaLWcSxaRONn6dBw=="
+  "notes": "热更新缓存修复：清单请求加时间戳防CDN旧缓存，两源都拉取最高版本，防误判已是最新",
+  "sig": "C19ruIE54TksCk+KgSIir1+nRx2+yAkC+GtqNBRBr2eyFKVW0km8u+dGi9WIUT7HRL7ybxWWkE9NE3dupbdtCA=="
 }
